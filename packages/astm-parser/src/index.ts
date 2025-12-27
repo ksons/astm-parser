@@ -1,8 +1,11 @@
 import DxfParser, { IEntity, ITextEntity } from 'dxf-parser';
 import * as fs from 'fs';
 import { Diagnostic, Severity } from './lib/Diagnostic.js';
+import { BlockEntity, PatternPiece, IShape } from './lib/PatternPiece.js';
 import { IPatternPiece } from './lib/interfaces.js';
-import { BlockEntity, PatternPiece } from './lib/PatternPiece.js';
+
+export type { IPatternPiece } from './lib/interfaces.js';
+export type { IShape } from './lib/PatternPiece.js';
 
 export const enum Units {
   MM = 1,
