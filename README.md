@@ -1,5 +1,15 @@
 # Open Patterns
 
+> [!WARNING]
+> **Deprecated.** This repository is no longer maintained. Its work continues at **[open-patterns.org](https://open-patterns.org/)**, the home of the Open Pattern Format (OPF).
+>
+> | Instead of | Use |
+> | --- | --- |
+> | DXF parser (`packages/astm-parser`) | [dxf2opf](https://github.com/open-patterns-org/dxf2opf) |
+> | SVG generation (`packages/opf2svg`) | [opf2svg](https://github.com/open-patterns-org/opf2svg) |
+> | Command line (`packages/cli`) | [opf-cli](https://github.com/open-patterns-org/opf-cli) |
+> | Specification and schema (`docs`, `schema`) | [OPF specification](https://open-patterns.org/spec/) |
+
 Monorepo for parsing and visualizing apparel pattern files in ASTM/AAMA DXF format.
 
 ## Packages
