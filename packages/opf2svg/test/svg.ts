@@ -1,12 +1,13 @@
 import { describe, it, beforeAll, expect } from 'vitest';
 import * as path from 'path';
+import { hasPatterns } from '../../astm-parser/test/helpers.js';
 
 import { ASTMParser, IOpenPatternFormat } from '@open-patterns/astm-parser';
 import { generateSVG } from '../src/index.js';
 
 const DXF_DIR = path.join(__dirname, '..', '..', 'astm-parser', 'test', 'data', 'dxf');
 
-describe('generateSVG', () => {
+describe.skipIf(!hasPatterns('simple.DXF', 'GMH2446F17_INCLALLOWANCE_ASTM.DXF'))('generateSVG', () => {
   let simple: IOpenPatternFormat;
   let withSewLines: IOpenPatternFormat;
 

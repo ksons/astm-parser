@@ -10,3 +10,10 @@ test/data/*
 # Local CLI output artifacts
 /test.json
 /test.svg
+
+# Real patterns must not be committed
+packages/astm-parser/test/data/dxf/*
+!packages/astm-parser/test/data/dxf/clo-box.dxf
+packages/astm-parser/test/data/dxf.json/
+/examples/
+/pattern.png

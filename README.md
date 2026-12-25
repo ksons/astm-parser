@@ -39,7 +39,7 @@ open-patterns/
 │   │   │       ├── Diagnostic.ts
 │   │   │       └── interfaces.ts
 │   │   └── test/
-│   │       └── data/dxf/      # Sample DXF files
+│   │       └── data/dxf/      # DXF files for tests (real patterns are not included)
 │   │
 │   ├── opf2svg/               # @open-patterns/opf2svg
 │   │   ├── src/

@@ -1,10 +1,11 @@
 import { describe, it, beforeAll, expect } from 'vitest';
 import * as path from 'path';
+import { hasPatterns } from './helpers.js';
 
 import { ASTMParser, Diagnostic, IOpenPatternFormat } from '../src/index.js';
 import { contourPointCount } from './helpers.js';
 
-describe('ASTM with mirror lines', () => {
+describe.skipIf(!hasPatterns('mirrored.DXF'))('ASTM with mirror lines', () => {
   let result: IOpenPatternFormat;
   let diagnostics: Diagnostic[];
 

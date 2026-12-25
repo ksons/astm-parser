@@ -1,9 +1,10 @@
 import { describe, it, beforeAll, expect } from 'vitest';
 import * as path from 'path';
+import { hasPatterns } from './helpers.js';
 
 import { ASTMParser, Diagnostic, IOpenPatternFormat } from '../src/index.js';
 
-describe('ASTM with drill holes', () => {
+describe.skipIf(!hasPatterns('drill-holes.DXF'))('ASTM with drill holes', () => {
   let result: IOpenPatternFormat;
   let diagnostics: Diagnostic[];
 

@@ -47,7 +47,7 @@ function allIndices(snapshot: ISizeSnapshot): number[] {
 
 describe('OPF schema validation', () => {
   it('finds DXF fixtures', () => {
-    expect(dxfFiles.length).toBeGreaterThan(20);
+    expect(dxfFiles.length).toBeGreaterThan(0);
   });
 
   it.each(dxfFiles)('%s parses to schema-valid OPF', async file => {

@@ -1,10 +1,11 @@
 import { describe, it, beforeAll, expect } from 'vitest';
 import * as path from 'path';
+import { hasPatterns } from './helpers.js';
 
 import { ASTMParser, Diagnostic, IOpenPatternFormat } from '../src/index.js';
 import { contourPointCount } from './helpers.js';
 
-describe('ASTM with seam allowance (sew lines + quality validation)', () => {
+describe.skipIf(!hasPatterns('GMH2446F17_INCLALLOWANCE_ASTM.DXF'))('ASTM with seam allowance (sew lines + quality validation)', () => {
   let result: IOpenPatternFormat;
   let diagnostics: Diagnostic[];
 

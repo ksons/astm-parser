@@ -1,10 +1,11 @@
 import { describe, it, beforeAll, expect } from 'vitest';
 import * as path from 'path';
+import { hasPatterns } from './helpers.js';
 
 import { ASTMParser, Diagnostic, IOpenPatternFormat, OPF_VERSION } from '../src/index.js';
 import { contourPointCount } from './helpers.js';
 
-describe('ASTM file', () => {
+describe.skipIf(!hasPatterns('simple.DXF'))('ASTM file', () => {
   let result: IOpenPatternFormat;
   let diagnostics: Diagnostic[];
 
